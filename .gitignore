@@ -1,0 +1,14 @@
+# project notes with details of the home network; kept on this PC only
+CLAUDE.md
+tv_config.json
+tv_config.mock.json
+camera_test.jpg
+# voiceprints are biometric data; the model is a 38 MB download
+voices/
+models/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# recordings of your own voice for voice_test.py
+voice_tests/

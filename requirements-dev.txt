@@ -1,0 +1,5 @@
+# Dev/test, camera and voice only. tv_remote.py and samsung_tv_finder.py stay stdlib-only.
+pytest
+opencv-python
+sherpa-onnx
+sounddevice
